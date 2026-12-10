@@ -70,7 +70,7 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 14_indexes_contents.md | 701–711 | INDEX OF NAMES and SUBJECT INDEX (re-sorted into English order, Russian page numbers kept); CONTENTS; catalogue entry and colophon; back cover |
 
 ## Next
-All source pages translated. Next: final assembly into Fedorov_Works_EN.md with translator's note, then glossary consistency check.
+COMPLETE. All printed pages [1]–711 and back cover translated. Assembled into Fedorov_Works_EN.md (translator's note + 61 section files in order). Glossary consistency check done: «ученые» rendered "scholars" in a few places corrected to "the learned"; other glossary terms consistent.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.

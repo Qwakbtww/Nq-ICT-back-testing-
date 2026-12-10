@@ -44,7 +44,7 @@ Deism is the most artificial, unnatural religion; only that religion can be call
 
 But a natural religion, that is, one that sets nature as the object of adoration (that which is below man), cannot properly be called natural, or proper to man; but to free oneself from such a religion, as from the dominion of nature, by words alone, by a mere change of opinions, is, it goes without saying, impossible.
 
-To introduce deism into India means to turn two hundred million Hindus into closet scholars. Deism is not at all the highest form of religion, just as the scholar or philosopher is by no means the highest stage, the ideal of mankind, but only its one-sided, deformed development.
+To introduce deism into India means to turn two hundred million Hindus into learned men of the study. Deism is not at all the highest form of religion, just as the scholar or philosopher is by no means the highest stage, the ideal of mankind, but only its one-sided, deformed development.
 
 In his attempts Ram Mohan Roy had not yet completely broken away from the natural Indian religion; while denying Brahmanism, he recognized the Vedas. Debendranath Tagore renounced them too, but had not yet attained full abstractness and lifelessness; he still recognized a personal God, the immortality of the soul, prayers, and at the same time recognized as real only moral, inner repentance; he also recognized the right of all to hear and read Holy Scripture — a right, it must be noted, completely imaginary for those who do not know how to read and cannot understand what is read or heard.
 
