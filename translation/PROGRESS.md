@@ -55,9 +55,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 08_critphil_c.md | 552–560 | END OF CRITICO-PHILOSOPHICAL ARTICLES: eternal return, arbitrariness, superhumanity, laughter of the superman, amor fati / odium fati; notes 24–32 |
 | 09_art.md | 561–574 | ARTICLES ON ART (complete): how art began, art of likenesses vs art of reality, contradiction of science and art, tragic and Bacchic in Schopenhauer/Nietzsche; note 1 |
 | 10_museum_a.md | 575–585 | THE MUSEUM, ITS MEANING AND PURPOSE, part 1 (museum as higher instance, Kremlin-museum, observatory, astronomy and philosophy); notes 1–3 |
+| 10_museum_b.md | 585–594 | Museum part 2 (assembly of persons, passive museum as book, impossibility of unity, library and catalogue, theology set apart); notes 4–5 |
 
 ## Next
-Resume at printed p. 585, Museum essay, paragraph "Отвлечение философии от астрономии...". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Museum notes used so far: 1–3.
+Resume at printed p. 594, Museum essay, paragraph "В сущности, светское и духовное составляют не два царства...". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Museum notes used so far: 1–5.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
