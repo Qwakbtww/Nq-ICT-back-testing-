@@ -12,9 +12,12 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 00c_intro_3.md | 28–39 | Intro cont. (history; museum; religion) |
 | 00d_intro_4.md | 40–51 | Intro end (religion; aesthetics; conclusion) |
 | 01_brotherhood_I_a.md | 52–66 (to end of § 10) | Title, Part I contents, epigraph, §§ 1–10 |
+| 01_brotherhood_I_b.md | 66–78 | Part I §§ 11–14, § 15 first half |
+| 01_brotherhood_I_c.md | 78–90 | Part I § 15 end – § 18 |
+| 01_brotherhood_I_d_II_a.md | 90–103 | Part I § 19 & end; Part II title, outline, § 1 start |
 
 ## Next
-Resume at printed p. 66, Part I § 11 ("Вопрос, составляющий предмет настоящей записки, имеет двоякое значение").
+Resume at printed p. 103, Part II § 1, paragraph "Если религия есть культ предков, или совокупная молитва...".
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
