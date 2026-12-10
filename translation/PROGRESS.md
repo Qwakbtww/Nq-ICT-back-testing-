@@ -48,9 +48,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 06_supramoralism_a.md | 473–486 | SUPRAMORALISM begins: definition, two disunities, Paschal questions I–IV (social vs natural question, dead and living religion, exploitation vs regulation, two reasons); notes 1–5 |
 | 06_supramoralism_b.md | 486–496 | Questions V–X (two feelings, two wills/moralities, two ways of life, science, art, faith and knowledge/Pascha); notes 6–10 |
 | 06_supramoralism_c.md | 496–503 | END OF SUPRAMORALISM: Questions XI–XII (minority/coming of age, autocracy), paradise of Dante; notes 11–15 |
+| 07_regulation_a.md | 505–520 | FROM VOL. II: title; ARTICLES ON REGULATION: "The horizontal position and the vertical: death and life"; notes 1–5. Page offset changes here: printed = PDF + 1 |
 
 ## Next
-Resume at printed p. 504, "From vol. II" title page, then Regulation articles p. 505 ("Горизонтальное положение и вертикальное"). Note numbering restarts.
+Resume at printed p. 520, Regulation article "Кто наш общий враг..." (printed = PDF + 1 from here; clean.py markers [[p.N]] now mean printed N+2). Regulation notes used so far: 1–5.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
