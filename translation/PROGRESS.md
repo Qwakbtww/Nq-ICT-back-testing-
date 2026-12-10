@@ -63,9 +63,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 12_letters_a.md | 638–645 | LETTERS: to V. A. Kozhevnikov, letters 1–4; notes 1–14 |
 | 12_letters_b.md | 645–654 | Letters to Kozhevnikov 5–9 (notes 15–31); Letters to various persons 10–13 (Peterson, Soloviev, Vereshchagin, Vashkevich; notes 1–12); last letter breaks off in source |
 | 13_notes_a.md | 655–667 | NOTES: general introduction; notes to "The Question of Brotherhood…" preamble, Part I (1–13), Part II (1–30) |
+| 13_notes_b.md | 667–676 | NOTES: Part III preamble and notes 1–70 |
 
 ## Next
-Resume at editors' notes, Part III (printed p. 667, PDF 664). In the back matter printed = PDF + 3. Notes text in scratchpad txt/c60.txt (word offsets: Part III 3993, Part IV 7782, Exhibition 9409, Supramoralism 10108, Regulation 10657, Crit-phil 10858, Art 11931, Museum 11997, Unpublished 12239, Letters 14385, Name index 16096, Contents 19106).
+Resume at editors' notes, Part IV (printed p. 676). In the back matter printed = PDF + 3. Notes text in scratchpad txt/c60.txt (word offsets: Part III 3993, Part IV 7782, Exhibition 9409, Supramoralism 10108, Regulation 10657, Crit-phil 10858, Art 11931, Museum 11997, Unpublished 12239, Letters 14385, Name index 16096, Contents 19106).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
