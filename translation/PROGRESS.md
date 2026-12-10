@@ -19,9 +19,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 02_brotherhood_II_c.md | 115–128 | Part II § 2 c) end, d), §§ items 1–3 (Islam) |
 | 02_brotherhood_II_d.md | 128–139 | Part II § 2 d) items 4–8 |
 | 02_brotherhood_II_e.md | 139–152 | Part II § 2 d) item 9 (a, b) |
+| 02_brotherhood_II_f.md | 152–165 | Part II § 2 d) items 10–13 |
 
 ## Next
-Resume at printed p. 152, item "10. Дать обет и не исполнить его...".
+Resume at printed p. 165, item "14. Полная добродетель состоит в соединении нравственности...".
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
