@@ -39,9 +39,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 04_brotherhood_IV_e.md | 362–376 | Burial/sanitary question, reality of death, intelligentsia as teachers, school with tower, Meru, liturgy and trade; notes 11–14 |
 | 04_brotherhood_IV_f.md | 377–391 | Industry as winter craft, Shipka and Berlin, morning round of the borders, oceanic vs continental, England, local liturgy, psychocracy, parish as historical society, self-condemnation; notes 15–18 |
 | 04_brotherhood_IV_g.md | 391–405 | Hell as darkness, Lenten parables, Chrysostom, Creed, origin of society, shame of birth, positivist altruism, negative and positive chastity, new organism; notes 19–24 |
+| 04_brotherhood_IV_h.md | 405–419 | Heredity and self-knowledge, psychophysiological diaries, marriage for resurrection, two types of women, house and temple architecture, things as idols, electricity, woman in the sanitary question; notes 25, 25a |
 
 ## Next
-Resume at printed p. 405, paragraph "Но чтобы окрылиться, одухотвориться...". Part IV notes used so far: 1–24.
+Resume at printed p. 419, paragraph "Все вещество есть прах предков...". Part IV notes used so far: 1–25a.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
