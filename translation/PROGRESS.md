@@ -49,9 +49,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 06_supramoralism_b.md | 486–496 | Questions V–X (two feelings, two wills/moralities, two ways of life, science, art, faith and knowledge/Pascha); notes 6–10 |
 | 06_supramoralism_c.md | 496–503 | END OF SUPRAMORALISM: Questions XI–XII (minority/coming of age, autocracy), paradise of Dante; notes 11–15 |
 | 07_regulation_a.md | 505–520 | FROM VOL. II: title; ARTICLES ON REGULATION: "The horizontal position and the vertical: death and life"; notes 1–5. Page offset changes here: printed = PDF + 1 |
+| 07_regulation_b.md | 521–529 | END OF REGULATION ARTICLES: "Who is our common enemy", "The heavenly sciences as fact and as project", "The future of astronomy", "The end of orphanhood"; note 6 |
 
 ## Next
-Resume at printed p. 520, Regulation article "Кто наш общий враг..." (printed = PDF + 1 from here; clean.py markers [[p.N]] now mean printed N+2). Regulation notes used so far: 1–5.
+Resume at printed p. 530, "СТАТЬИ КРИТИКО-ФИЛОСОФСКОГО СОДЕРЖАНИЯ" ("Два исторических типа мировоззрений"). Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Note numbering restarts.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
