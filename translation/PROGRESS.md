@@ -45,9 +45,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 05_exhibition_1889_a.md | 442–455 | EXHIBITION OF 1889 begins: title, woman-idol at the 1882 exhibition, museum founded on the Encyclopédie, assembly-ball, lower storey (Lecky), three progresses, educative significance, Mormonism; notes 1–5 |
 | 05_exhibition_1889_b.md | 455–463 | France and Germany, French exhibition in Moscow, Slavophile tolerance, all-scientific museum and three unities, good/true/beautiful, betrayal of fathers, industrialism within and militarism without; notes 6–9 |
 | 05_exhibition_1889_c.md | 464–472 | END OF EXHIBITION: violation of the commandments, exhibition vs museum, two prefaces, Ptolemaic and Copernican art, temple-museum with tower, apostolic scepticism, coronation exhibition; notes 10–12 |
+| 06_supramoralism_a.md | 473–486 | SUPRAMORALISM begins: definition, two disunities, Paschal questions I–IV (social vs natural question, dead and living religion, exploitation vs regulation, two reasons); notes 1–5 |
 
 ## Next
-Resume at printed p. 473, start of section 3 "Супраморализм, или всеобщий синтез". Note numbering restarts at 1.
+Resume at printed p. 486, Supramoralism "Вопрос V. О двух чувствах...". Supramoralism notes used so far: 1–5.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
