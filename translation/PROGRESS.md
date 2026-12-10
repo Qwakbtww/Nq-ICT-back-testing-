@@ -58,9 +58,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 10_museum_b.md | 585–594 | Museum part 2 (assembly of persons, passive museum as book, impossibility of unity, library and catalogue, theology set apart); notes 4–5 |
 | 10_museum_c.md | 594–604 | END OF MUSEUM: secular/spiritual, catalogue, museum as memory and investigation of the unbrotherly state, categories of relations, hunger and gold, museum as highest school |
 | 11_unpublished_a.md | 605–618 | FROM THE UNPUBLISHED: Articles: "What is good?" (I–II, on Tolstoy; notes 1–5), review of Bellamy and Gronlund, first part (notes 1–11) |
+| 11_unpublished_b.md | 618–629 | Bellamy/Gronlund review (end, notes 12–13); "Journalism, what it is…"; "Aesthetic and philosophical fragments" 1–5 with three "* * *" sections |
 
 ## Next
-Resume at printed p. 618, Bellamy/Gronlund review after "* * *" ("Промышленная армия..."). Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Note numbers restart with each article (as in source); Bellamy notes used: 1–11.
+Resume at printed p. 629, fragment "6" (Descartes…). Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Note numbers restart with each article (as in source).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
