@@ -31,9 +31,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 03_brotherhood_III_g.md | 262–274 | Crusades, Islam as 'one battle', outflanking & discovery of the globe, Catholic/Protestant 'task'; notes 49–51 |
 | 03_brotherhood_III_h.md | 274–285 | Struggle for the routes to India, Napoleon, memorial meal vs banquet, common vs social task, French Revolution; notes 52–55 |
 | 03_brotherhood_III_i.md | 285–297 | Russia's overland outflanking/disarmament, Petersburg, Istanbul's influence, Suleiman, Luther's fatalism, West returning to Christianity, criticism → project; notes 56–63 |
+| 03_brotherhood_III_j.md | 297–312 | End of Part III: project (projective immortality), end of the world, civilization & pessimism, Russia's ten 'rudiments', fiunt/nascuntur, Franklin; notes 64, 64a, 65–70 |
 
 ## Next
-Resume at printed p. 297, Part III paragraph "Россия, вступая в союз с протестантскою и свободомыслящею Европой...". Part III notes used so far: 1–63 (incl. 33a, 37a).
+Resume at printed p. 313, PART IV "В чем наша задача?" (start). Part III complete (notes 1–70).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
