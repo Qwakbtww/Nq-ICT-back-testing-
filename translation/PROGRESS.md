@@ -67,9 +67,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 13_notes_c.md | 676–685 | NOTES: Part IV (1–28); Exhibition of 1889 (1–12); Supramoralism (1–15); Articles on regulation (1–6) |
 | 13_notes_d.md | 685–695 | NOTES: Critico-philosophical articles (1–32); Art (1); Museum (1–5); From the unpublished: articles and fragments 1–9 |
 | 13_notes_e.md | 695–700 | NOTES to the Letters: to Kozhevnikov (1–31); to various persons (1–12). End of editors' notes |
+| 14_indexes_contents.md | 701–711 | INDEX OF NAMES and SUBJECT INDEX (re-sorted into English order, Russian page numbers kept); CONTENTS; catalogue entry and colophon; back cover |
 
 ## Next
-Resume at INDEX OF NAMES (printed p. 701, PDF 698), then SUBJECT INDEX (PDF 702) and CONTENTS (PDF 707). In the back matter printed = PDF + 3. Notes text in scratchpad txt/c60.txt (word offsets: Part III 3993, Part IV 7782, Exhibition 9409, Supramoralism 10108, Regulation 10657, Crit-phil 10858, Art 11931, Museum 11997, Unpublished 12239, Letters 14385, Name index 16096, Contents 19106).
+All source pages translated. Next: final assembly into Fedorov_Works_EN.md with translator's note, then glossary consistency check.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
