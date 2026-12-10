@@ -43,9 +43,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 04_brotherhood_IV_i.md | 419–432 | Particles as dust of forebears, order of resurrection, solar system as economy, original organs, critique of philosophy and positivism, projective freedom, series of betrayals; notes 26–27 |
 | 04_brotherhood_IV_j.md | 432–441 | END OF PART IV: Faust, morality extended to nature, "mortal" instead of "man", temple sacraments, four distortions of the world into nature; note 28 |
 | 05_exhibition_1889_a.md | 442–455 | EXHIBITION OF 1889 begins: title, woman-idol at the 1882 exhibition, museum founded on the Encyclopédie, assembly-ball, lower storey (Lecky), three progresses, educative significance, Mormonism; notes 1–5 |
+| 05_exhibition_1889_b.md | 455–463 | France and Germany, French exhibition in Moscow, Slavophile tolerance, all-scientific museum and three unities, good/true/beautiful, betrayal of fathers, industrialism within and militarism without; notes 6–9 |
 
 ## Next
-Resume at printed p. 455, Exhibition paragraph "Устроив выставку, показав свои богатства в 1867 году...". Exhibition notes used so far: 1–5.
+Resume at printed p. 464, Exhibition paragraph "Итак, выставка, с одной стороны, показывает богатство как приманку...". Exhibition notes used so far: 1–9.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
