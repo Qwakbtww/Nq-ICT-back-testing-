@@ -29,9 +29,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 03_brotherhood_III_e.md | 236–250 | Constantinople continued: Trinity as pattern, iconoclasm, Parnassian/Alpine peninsulas; notes 29–38 |
 | 03_brotherhood_III_f.md | 250–262 | India legends, Byzantine testament, Orthodoxy as rite, Eucharist, Catholicism, Crusades, Dante; notes 39–48 |
 | 03_brotherhood_III_g.md | 262–274 | Crusades, Islam as 'one battle', outflanking & discovery of the globe, Catholic/Protestant 'task'; notes 49–51 |
+| 03_brotherhood_III_h.md | 274–285 | Struggle for the routes to India, Napoleon, memorial meal vs banquet, common vs social task, French Revolution; notes 52–55 |
 
 ## Next
-Resume at printed p. 274, Part III paragraph "Управление вышесказанными обходными движениями переходило...". Part III notes used so far: 1–51 (incl. 33a, 37a).
+Resume at printed p. 285, Part III paragraph "Все народы Передней Азии, прибрежий Средиземного моря...". Part III notes used so far: 1–55 (incl. 33a, 37a).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
