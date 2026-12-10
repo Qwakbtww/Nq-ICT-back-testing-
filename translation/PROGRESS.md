@@ -65,9 +65,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 13_notes_a.md | 656–667 | NOTES: general introduction; notes to "The Question of Brotherhood…" preamble, Part I (1–13), Part II (1–30) |
 | 13_notes_b.md | 667–676 | NOTES: Part III preamble and notes 1–70 |
 | 13_notes_c.md | 676–685 | NOTES: Part IV (1–28); Exhibition of 1889 (1–12); Supramoralism (1–15); Articles on regulation (1–6) |
+| 13_notes_d.md | 685–695 | NOTES: Critico-philosophical articles (1–32); Art (1); Museum (1–5); From the unpublished: articles and fragments 1–9 |
 
 ## Next
-Resume at editors' notes, Critico-philosophical articles (printed p. 685). In the back matter printed = PDF + 3. Notes text in scratchpad txt/c60.txt (word offsets: Part III 3993, Part IV 7782, Exhibition 9409, Supramoralism 10108, Regulation 10657, Crit-phil 10858, Art 11931, Museum 11997, Unpublished 12239, Letters 14385, Name index 16096, Contents 19106).
+Resume at editors' notes to the Letters (printed p. 695). In the back matter printed = PDF + 3. Notes text in scratchpad txt/c60.txt (word offsets: Part III 3993, Part IV 7782, Exhibition 9409, Supramoralism 10108, Regulation 10657, Crit-phil 10858, Art 11931, Museum 11997, Unpublished 12239, Letters 14385, Name index 16096, Contents 19106).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
