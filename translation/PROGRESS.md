@@ -38,9 +38,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 04_brotherhood_IV_d.md | 350–362 | Sanitary & food questions, town vs commune, Karazin's aerostat regulation, meteorites, celestial space as abodes of the fathers; note IV 10 |
 | 04_brotherhood_IV_e.md | 362–376 | Burial/sanitary question, reality of death, intelligentsia as teachers, school with tower, Meru, liturgy and trade; notes 11–14 |
 | 04_brotherhood_IV_f.md | 377–391 | Industry as winter craft, Shipka and Berlin, morning round of the borders, oceanic vs continental, England, local liturgy, psychocracy, parish as historical society, self-condemnation; notes 15–18 |
+| 04_brotherhood_IV_g.md | 391–405 | Hell as darkness, Lenten parables, Chrysostom, Creed, origin of society, shame of birth, positivist altruism, negative and positive chastity, new organism; notes 19–24 |
 
 ## Next
-Resume at printed p. 391, paragraph "И в самом деле, путем самоосуждения и критики...". Part IV notes used so far: 1–18.
+Resume at printed p. 405, paragraph "Но чтобы окрылиться, одухотвориться...". Part IV notes used so far: 1–24.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
