@@ -1,4 +1,4 @@
-<!-- Source: printed pp. 618–629 (review of Bellamy and Gronlund, concluded; "Journalism, what it is and what it ought to be"; "Aesthetic and philosophical fragments" 1–5). Note numbers restart with each article, as in the Russian edition. -->
+<!-- Source: printed pp. 618–630 (review of Bellamy and Gronlund, concluded; "Journalism, what it is and what it ought to be"; "Aesthetic and philosophical fragments" 1–5). Note numbers restart with each article, as in the Russian edition. -->
 
 \* \* \*
 

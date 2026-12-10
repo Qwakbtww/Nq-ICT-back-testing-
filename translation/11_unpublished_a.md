@@ -1,4 +1,4 @@
-<!-- Source: printed pp. 605–618 (title "From the unpublished"; Articles: "What is good?", review of Bellamy and Gronlund, first part). Note numbers restart with each article, as in the Russian edition. "[...]" marks omissions made by the editors of the Russian edition. -->
+<!-- Source: printed pp. 606–618 (title "From the unpublished"; Articles: "What is good?", review of Bellamy and Gronlund, first part). Note numbers restart with each article, as in the Russian edition. "[...]" marks omissions made by the editors of the Russian edition. -->
 
 # FROM THE UNPUBLISHED
 
