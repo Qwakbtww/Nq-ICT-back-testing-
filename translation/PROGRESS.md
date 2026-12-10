@@ -61,9 +61,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 11_unpublished_b.md | 618–630 | Bellamy/Gronlund review (end, notes 12–13); "Journalism, what it is…"; "Aesthetic and philosophical fragments" 1–5 with three "* * *" sections |
 | 11_unpublished_c.md | 630–637 | "Aesthetic and philosophical fragments" 6–9 (Descartes; Augustine and Rousseau; "A small episode… or a colossal project"; the 52nd year of the thought); end of FROM THE UNPUBLISHED |
 | 12_letters_a.md | 638–645 | LETTERS: to V. A. Kozhevnikov, letters 1–4; notes 1–14 |
+| 12_letters_b.md | 645–654 | Letters to Kozhevnikov 5–9 (notes 15–31); Letters to various persons 10–13 (Peterson, Soloviev, Vereshchagin, Vashkevich; notes 1–12); last letter breaks off in source |
 
 ## Next
-Resume at printed p. 645, letter 5 (21 March 1899); letter notes continue from 15. From PDF 605 printed = PDF + 2 (PDF 604 = half-title "From the unpublished", p. 606); from about PDF 654 printed = PDF + 3. Note numbers restart with each article (as in source).
+Resume at back matter: PDF 653 (half-title "Notes. Indexes"), editors' NOTES from PDF 654 (printed 657; printed = PDF + 3 here).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
