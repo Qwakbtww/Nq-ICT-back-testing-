@@ -34,9 +34,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 03_brotherhood_III_j.md | 297–312 | End of Part III: project (projective immortality), end of the world, civilization & pessimism, Russia's ten 'rudiments', fiunt/nascuntur, Franklin; notes 64, 64a, 65–70 |
 | 04_brotherhood_IV_a.md | 313–326 | PART IV 'What is our task?': imaginary vs real resurrection, urban vs rural knowledge, kinship of peoples, philological Pentecost, temple of Wisdom; notes IV 1–4 |
 | 04_brotherhood_IV_b.md | 327–339 | Temple-museum of Wisdom, organism vs Trinity type, 'no eternal enmity', England/expatriation, cruising & railway to India, Brahmo deism; notes IV 5–8 |
+| 04_brotherhood_IV_c.md | 339–350 | Pamir expedition, relics, land for the Hindus, influence of India, organism society, fifth commandment & resurrection; note IV 9 |
 
 ## Next
-Resume at printed p. 339, Part IV paragraph "Но не надо забывать, что рубеж Индии, возвышенность Памира...". Part IV notes used so far: 1–8.
+Resume at printed p. 350, Part IV section "*Санитарный вопрос.* Впрочем, интересы прошедших поколений...". Part IV notes used so far: 1–9.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
