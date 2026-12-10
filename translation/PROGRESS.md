@@ -7,10 +7,17 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 ## Done
 | File | Printed pages | Content |
 |---|---|---|
+| 00a_front_matter_intro_1.md | [1]–16 | Title pages, imprint, Semenova intro (start) |
+| 00b_intro_2.md | 16–28 | Intro cont. (utopian character; regulation) |
+| 00c_intro_3.md | 28–39 | Intro cont. (history; museum; religion) |
+| 00d_intro_4.md | 40–51 | Intro end (religion; aesthetics; conclusion) |
 | 01_brotherhood_I_a.md | 52–66 (to end of § 10) | Title, Part I contents, epigraph, §§ 1–10 |
 
 ## Next
 Resume at printed p. 66, Part I § 11 ("Вопрос, составляющий предмет настоящей записки, имеет двоякое значение").
+
+Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
+Intro footnotes numbered continuously 1–78 across 00a–00d.
 
 ## Remaining sections (printed pages)
 1. Question of Brotherhood: Part I (53) – Part II (95) – Part III (194) – Part IV (313)
