@@ -24,9 +24,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 02_brotherhood_II_h.md | 177–188 | Part II § 2 d) items 21–22 |
 | 02_brotherhood_II_i_III_a.md | 188–203 | Part II items 23–24, end; Part III contents, § 1 A beginning |
 | 03_brotherhood_III_b.md | 203–214 | Part III § 1 A cont., § 2 a)–b) |
+| 03_brotherhood_III_c.md | 214–225 | Part III § 2 c)–e), § 3 |
 
 ## Next
-Resume at printed p. 214, Part III § 2 "в) Стараясь уяснить себе, почему за Воскресением Христа...". Part III notes used so far: 1–8.
+Resume at printed p. 225, Part III "4. а) С падением Иерусалима...". Part III notes used so far: 1–17.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
