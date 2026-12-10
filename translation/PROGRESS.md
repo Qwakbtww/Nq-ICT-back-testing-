@@ -21,9 +21,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 02_brotherhood_II_e.md | 139–152 | Part II § 2 d) item 9 (a, b) |
 | 02_brotherhood_II_f.md | 152–165 | Part II § 2 d) items 10–13 |
 | 02_brotherhood_II_g.md | 165–176 | Part II § 2 d) items 14–20 |
+| 02_brotherhood_II_h.md | 177–188 | Part II § 2 d) items 21–22 |
 
 ## Next
-Resume at printed p. 177, item "21. Юбилеи, хотя и были исполнением божественного закона...".
+Resume at printed p. 188, item "23. Собирание может быть прочно только около поминальной трапезы..." (then Part III, p. 194).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
