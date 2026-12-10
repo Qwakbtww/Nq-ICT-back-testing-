@@ -36,9 +36,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 04_brotherhood_IV_b.md | 327–339 | Temple-museum of Wisdom, organism vs Trinity type, 'no eternal enmity', England/expatriation, cruising & railway to India, Brahmo deism; notes IV 5–8 |
 | 04_brotherhood_IV_c.md | 339–350 | Pamir expedition, relics, land for the Hindus, influence of India, organism society, fifth commandment & resurrection; note IV 9 |
 | 04_brotherhood_IV_d.md | 350–362 | Sanitary & food questions, town vs commune, Karazin's aerostat regulation, meteorites, celestial space as abodes of the fathers; note IV 10 |
+| 04_brotherhood_IV_e.md | 362–376 | Burial/sanitary question, reality of death, intelligentsia as teachers, school with tower, Meru, liturgy and trade; notes 11–14 |
 
 ## Next
-Resume at printed p. 362, Part IV paragraph "Три частных вопроса: о регулировании атмосферных явлений...". Part IV notes used so far: 1–10.
+Resume at printed p. 377 (start of page). Part IV notes used so far: 1–14.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
