@@ -17,9 +17,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 01_brotherhood_I_d_II_a.md | 90–103 | Part I § 19 & end; Part II title, outline, § 1 start |
 | 02_brotherhood_II_b.md | 103–115 | Part II § 1 end, § 2 a)–c) start |
 | 02_brotherhood_II_c.md | 115–128 | Part II § 2 c) end, d), §§ items 1–3 (Islam) |
+| 02_brotherhood_II_d.md | 128–139 | Part II § 2 d) items 4–8 |
 
 ## Next
-Resume at printed p. 128, item "4. Признание себя (по христианскому критерию) сынами всех умерших отцов...".
+Resume at printed p. 139, item "9. Народ, который не мог удовлетвориться бессыновним Богом ислама...".
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
