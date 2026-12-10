@@ -54,9 +54,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 08_critphil_b.md | 541–552 | Kant and the Gospel child, Kant's categories, two reasons, Hegel (panlogism/illogism), Nietzsche ("Black Kingdom"); notes 11–23 |
 | 08_critphil_c.md | 552–560 | END OF CRITICO-PHILOSOPHICAL ARTICLES: eternal return, arbitrariness, superhumanity, laughter of the superman, amor fati / odium fati; notes 24–32 |
 | 09_art.md | 561–574 | ARTICLES ON ART (complete): how art began, art of likenesses vs art of reality, contradiction of science and art, tragic and Bacchic in Schopenhauer/Nietzsche; note 1 |
+| 10_museum_a.md | 575–585 | THE MUSEUM, ITS MEANING AND PURPOSE, part 1 (museum as higher instance, Kremlin-museum, observatory, astronomy and philosophy); notes 1–3 |
 
 ## Next
-Resume at printed p. 575, "МУЗЕЙ, ЕГО СМЫСЛ И НАЗНАЧЕНИЕ". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Note numbering restarts.
+Resume at printed p. 585, Museum essay, paragraph "Отвлечение философии от астрономии...". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Museum notes used so far: 1–3.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
