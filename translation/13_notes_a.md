@@ -1,4 +1,4 @@
-<!-- Source: printed pp. 655–667 (half-title "Notes. Indexes"; NOTES: general introduction; notes to "The Question of Brotherhood…", preamble, Part I and Part II). The editors' notes are by the editors of the 1982 Russian edition. Each note ends with the page of the Russian edition to which it refers; these are the printed page numbers recorded in the "Source" headers of the translation files. -->
+<!-- Source: printed pp. 656–667 (half-title "Notes. Indexes"; NOTES: general introduction; notes to "The Question of Brotherhood…", preamble, Part I and Part II). The editors' notes are by the editors of the 1982 Russian edition. Each note ends with the page of the Russian edition to which it refers; these are the printed page numbers recorded in the "Source" headers of the translation files. -->
 
 # NOTES. INDEXES
 
