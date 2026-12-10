@@ -42,9 +42,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 04_brotherhood_IV_h.md | 405–419 | Heredity and self-knowledge, psychophysiological diaries, marriage for resurrection, two types of women, house and temple architecture, things as idols, electricity, woman in the sanitary question; notes 25, 25a |
 | 04_brotherhood_IV_i.md | 419–432 | Particles as dust of forebears, order of resurrection, solar system as economy, original organs, critique of philosophy and positivism, projective freedom, series of betrayals; notes 26–27 |
 | 04_brotherhood_IV_j.md | 432–441 | END OF PART IV: Faust, morality extended to nature, "mortal" instead of "man", temple sacraments, four distortions of the world into nature; note 28 |
+| 05_exhibition_1889_a.md | 442–455 | EXHIBITION OF 1889 begins: title, woman-idol at the 1882 exhibition, museum founded on the Encyclopédie, assembly-ball, lower storey (Lecky), three progresses, educative significance, Mormonism; notes 1–5 |
 
 ## Next
-Resume at printed p. 442, start of section 2 "Выставка 1889 года" (title page + "К проекту юбилейной столетней выставки"). Note numbering for this section restarts at 1 (editors' notes).
+Resume at printed p. 455, Exhibition paragraph "Устроив выставку, показав свои богатства в 1867 году...". Exhibition notes used so far: 1–5.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
