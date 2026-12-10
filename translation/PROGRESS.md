@@ -51,9 +51,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 07_regulation_a.md | 505–520 | FROM VOL. II: title; ARTICLES ON REGULATION: "The horizontal position and the vertical: death and life"; notes 1–5. Page offset changes here: printed = PDF + 1 |
 | 07_regulation_b.md | 521–529 | END OF REGULATION ARTICLES: "Who is our common enemy", "The heavenly sciences as fact and as project", "The future of astronomy", "The end of orphanhood"; note 6 |
 | 08_critphil_a.md | 530–541 | CRITICO-PHILOSOPHICAL ARTICLES begin: two types of world-view, purposiveness, Last Judgment of philosophy, yoke of Kant, two Critiques, Kantianism/Germanism, limits, three reasons; notes 1–10 |
+| 08_critphil_b.md | 541–552 | Kant and the Gospel child, Kant's categories, two reasons, Hegel (panlogism/illogism), Nietzsche ("Black Kingdom"); notes 11–23 |
 
 ## Next
-Resume at printed p. 541, "Кант и евангельское дитя, или Сын человеческий". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Critico-philosophical notes used so far: 1–10.
+Resume at printed p. 552, "Бесчисленные невольные возвраты или единый, сознательный и добровольный возврат?". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Critico-philosophical notes used so far: 1–23.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
