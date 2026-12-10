@@ -20,9 +20,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 02_brotherhood_II_d.md | 128–139 | Part II § 2 d) items 4–8 |
 | 02_brotherhood_II_e.md | 139–152 | Part II § 2 d) item 9 (a, b) |
 | 02_brotherhood_II_f.md | 152–165 | Part II § 2 d) items 10–13 |
+| 02_brotherhood_II_g.md | 165–176 | Part II § 2 d) items 14–20 |
 
 ## Next
-Resume at printed p. 165, item "14. Полная добродетель состоит в соединении нравственности...".
+Resume at printed p. 177, item "21. Юбилеи, хотя и были исполнением божественного закона...".
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
