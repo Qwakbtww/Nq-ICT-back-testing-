@@ -27,9 +27,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 03_brotherhood_III_c.md | 214–225 | Part III § 2 c)–e), § 3 |
 | 03_brotherhood_III_d.md | 225–236 | Part III § 4 a)–e), Constantinople |
 | 03_brotherhood_III_e.md | 236–250 | Constantinople continued: Trinity as pattern, iconoclasm, Parnassian/Alpine peninsulas; notes 29–38 |
+| 03_brotherhood_III_f.md | 250–262 | India legends, Byzantine testament, Orthodoxy as rite, Eucharist, Catholicism, Crusades, Dante; notes 39–48 |
 
 ## Next
-Resume at printed p. 250, Part III paragraph "Влияние Константинополя, выразившееся возрождением наук...". Part III notes used so far: 1–38 (incl. 33a, 37a).
+Resume at printed p. 262, Part III paragraph "Мысль завладеть Константинополем родилась еще у крестоносцев...". Part III notes used so far: 1–48 (incl. 33a, 37a).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
