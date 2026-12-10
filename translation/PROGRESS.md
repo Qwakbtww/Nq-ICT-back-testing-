@@ -41,9 +41,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 04_brotherhood_IV_g.md | 391–405 | Hell as darkness, Lenten parables, Chrysostom, Creed, origin of society, shame of birth, positivist altruism, negative and positive chastity, new organism; notes 19–24 |
 | 04_brotherhood_IV_h.md | 405–419 | Heredity and self-knowledge, psychophysiological diaries, marriage for resurrection, two types of women, house and temple architecture, things as idols, electricity, woman in the sanitary question; notes 25, 25a |
 | 04_brotherhood_IV_i.md | 419–432 | Particles as dust of forebears, order of resurrection, solar system as economy, original organs, critique of philosophy and positivism, projective freedom, series of betrayals; notes 26–27 |
+| 04_brotherhood_IV_j.md | 432–441 | END OF PART IV: Faust, morality extended to nature, "mortal" instead of "man", temple sacraments, four distortions of the world into nature; note 28 |
 
 ## Next
-Resume at printed p. 432, paragraph "«Что даст человек в измену за душу свою?»". Part IV notes used so far: 1–27.
+Resume at printed p. 442, start of section 2 "Выставка 1889 года" (title page + "К проекту юбилейной столетней выставки"). Note numbering for this section restarts at 1 (editors' notes).
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
