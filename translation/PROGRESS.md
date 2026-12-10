@@ -53,9 +53,10 @@ Tools: `_tools/clean.py FIRST_PDF LAST_PDF` (extract + clean, marks `[[p.N]]` = 
 | 08_critphil_a.md | 530–541 | CRITICO-PHILOSOPHICAL ARTICLES begin: two types of world-view, purposiveness, Last Judgment of philosophy, yoke of Kant, two Critiques, Kantianism/Germanism, limits, three reasons; notes 1–10 |
 | 08_critphil_b.md | 541–552 | Kant and the Gospel child, Kant's categories, two reasons, Hegel (panlogism/illogism), Nietzsche ("Black Kingdom"); notes 11–23 |
 | 08_critphil_c.md | 552–560 | END OF CRITICO-PHILOSOPHICAL ARTICLES: eternal return, arbitrariness, superhumanity, laughter of the superman, amor fati / odium fati; notes 24–32 |
+| 09_art.md | 561–574 | ARTICLES ON ART (complete): how art began, art of likenesses vs art of reality, contradiction of science and art, tragic and Bacchic in Schopenhauer/Nietzsche; note 1 |
 
 ## Next
-Resume at printed p. 561, "СТАТЬИ ОБ ИСКУССТВЕ" ("Как началось искусство, чем оно стало и чем должно оно быть?"). Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Note numbering restarts.
+Resume at printed p. 575, "МУЗЕЙ, ЕГО СМЫСЛ И НАЗНАЧЕНИЕ". Printed = PDF + 1; clean.py markers [[p.N]] mean printed N+2. Note numbering restarts.
 
 Scope per user: ALL pages of the PDF, incl. front matter and back matter (editors' notes, contents after p. 656).
 Intro footnotes numbered continuously 1–78 across 00a–00d.
